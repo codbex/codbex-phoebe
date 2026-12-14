@@ -16,6 +16,11 @@ import org.junit.jupiter.api.Test;
 class HomePageIT extends PhoebeIntegrationTest {
 
     /**
+     * Static copy on the Home landing page - deterministic, unlike the user-dependent greeting.
+     */
+    private static final String HOME_LANDING_TAGLINE = "Everything starts here. Pick where you want to work today.";
+
+    /**
      * The root path lands on the Home launchpad, which carries no IDE perspectives - the Workbench
      * welcome view is asserted separately.
      */
@@ -24,6 +29,7 @@ class HomePageIT extends PhoebeIntegrationTest {
         ide.openHomePage();
 
         browser.assertElementExistsByTypeAndText(HtmlElementType.SPAN, "Phoebe");
+        browser.assertElementExistsByTypeAndText(HtmlElementType.PARAGRAPH, HOME_LANDING_TAGLINE);
     }
 
     @Test
