@@ -2,7 +2,7 @@
 
 [![Build Status](https://github.com/codbex/codbex-phoebe/actions/workflows/build.yaml/badge.svg)](https://github.com/codbex/codbex-phoebe/actions/workflows/build.yaml)
 [![Eclipse License](https://img.shields.io/badge/License-EPL%202.0-brightgreen.svg)](https://github.com/codbex/codbex-phoebe/blob/main/LICENSE)
-[![Maven Central](https://img.shields.io/maven-central/v/com.codbex.phoebe/codbex-phoebe-application.svg)](https://central.sonatype.com/namespace/com.codbex.phoebe)
+[![Release](https://img.shields.io/github/v/release/codbex/codbex-phoebe?label=release)](https://github.com/codbex/codbex-phoebe/releases/latest)
 
 Web IDE for [Apache Airflow](https://airflow.apache.org/) workflows development.
 
